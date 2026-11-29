@@ -1,0 +1,27 @@
+{
+  "name": "reseller-toolkit",
+  "version": "0.1.0",
+  "description": "Marketplace fee and profit math (eBay, Depop, Whatnot, Poshmark, Mercari, Etsy) and listing CSV conversion (Shopify, eBay) for resellers.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "reseller-toolkit": "bin/reseller-toolkit.js"
+  },
+  "files": ["src", "bin", "examples"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["reseller", "ebay", "ebay-fees", "fee-calculator", "depop", "poshmark", "mercari", "whatnot", "etsy", "shopify", "csv", "crosslisting", "bulk-listing"],
+  "homepage": "https://listhelm.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/listhelm/reseller-toolkit.git"
+  },
+  "bugs": "https://github.com/listhelm/reseller-toolkit/issues",
+  "author": "ListHelm (https://listhelm.com)",
+  "license": "MIT"
+}

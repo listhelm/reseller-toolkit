@@ -1,0 +1,4 @@
+URL handle,Title,Description,Vendor,Type,Tags,Published on online store,Status,SKU,Price,Inventory tracker,Inventory quantity,Continue selling when out of stock,Weight value (grams),Requires shipping,Product image URL,Image position
+vintage-levis-501-jeans-w32,Vintage Levi's 501 Jeans W32 L30,"<p>Medium wash, button fly.<br>Light fading at the knees.</p>",Levi's,Jeans,"vintage, denim",false,draft,DEN-001,45.00,shopify,1,deny,700,true,https://example.com/img/den-001-front.jpg,1
+vintage-levis-501-jeans-w32,,,,,,,,,,,,,,,https://example.com/img/den-001-back.jpg,2
+nike-air-max-90-size-10,Nike Air Max 90 Size 10,"Worn twice, original box.",Nike,Sneakers,sneakers,false,draft,SNK-014,85.00,shopify,1,deny,1100,true,https://example.com/img/snk-014.jpg,1
